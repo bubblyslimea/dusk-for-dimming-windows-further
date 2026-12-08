@@ -16,7 +16,7 @@ that's how Dusk started
 
 ## which screen is which?
 
-1. extract **Dusk-1.4.0-Windows-x64.zip** to a folder you'll keep
+1. extract [**Dusk-1.4.0-Windows-x64.zip**](https://github.com/bubblyslimea/dusk-for-dimming-windows-further/releases/download/v1.4.0/Dusk-1.4.0-Windows-x64.zip) to a folder you'll keep
 2. open **Dusk.exe** and click **identify** in **Monitors** to put a number on each screen
 3. slide right to dim that screen, then **hide to tray** when it feels right
 
