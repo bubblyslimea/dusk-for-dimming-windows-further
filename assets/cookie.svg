@@ -1,0 +1,39 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='440' height='340' viewBox='0 0 440 340' font-family='Segoe UI, Open Sans, sans-serif' xml:space='preserve'>
+<title>Dusk Cookie preview</title>
+<rect x='0' y='0' width='440' height='340' rx='16' fill='#161923'/>
+<rect x='24' y='19' width='92' height='38' rx='9' fill='#282d3c'/>
+<text x='70' y='43.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='middle'>Desktop</text>
+<rect x='124' y='19' width='92' height='38' rx='9' fill='#282d3c'/>
+<text x='170' y='43.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='middle'>Monitors</text>
+<rect x='224' y='19' width='92' height='38' rx='9' fill='#ffcc8a'/>
+<text x='270' y='43.1' fill='#1e1d24' font-size='15' font-weight='600' text-anchor='middle'>Cookie</text>
+<rect x='324' y='19' width='92' height='38' rx='9' fill='#282d3c'/>
+<text x='370' y='43.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='middle'>Settings</text>
+<rect x='191' y='72' width='58' height='58' rx='29' fill='#e8af70'/>
+<rect x='191' y='70' width='58' height='57' rx='28' fill='#ffcc8a'/>
+<rect x='197' y='75' width='43' height='43' rx='21' fill='#ffdba5'/>
+<rect x='222' y='62' width='22' height='22' rx='11' fill='#161923'/>
+<rect x='232' y='72' width='22' height='22' rx='11' fill='#161923'/>
+<rect x='241' y='84' width='17' height='17' rx='8' fill='#161923'/>
+<rect x='204' y='86' width='7' height='7' rx='3' fill='#4b3a2e'/>
+<rect x='220' y='91' width='6' height='6' rx='3' fill='#4b3a2e'/>
+<rect x='213' y='105' width='8' height='8' rx='4' fill='#4b3a2e'/>
+<rect x='234' y='102' width='6' height='6' rx='3' fill='#4b3a2e'/>
+<rect x='200' y='101' width='4' height='4' rx='2' fill='#4b3a2e'/>
+<rect x='226' y='116' width='4' height='4' rx='2' fill='#4b3a2e'/>
+<rect x='240' y='68' width='5' height='5' rx='2' fill='#ffcc8a'/>
+<rect x='252' y='79' width='4' height='4' rx='2' fill='#ffdba5'/>
+<rect x='252' y='65' width='3' height='3' rx='1' fill='#e8af70'/>
+<text x='220' y='152.6' fill='#f4f5fa' font-size='15' font-weight='400' text-anchor='middle'>i made Dusk for my three screens</text>
+<text x='220' y='173.6' fill='#f4f5fa' font-size='15' font-weight='400' text-anchor='middle'>and now it's on yours too !!</text>
+<text x='220' y='258.26' fill='#acb5c9' font-size='14' font-weight='400' text-anchor='middle'>cookies help cover the time and tools i put into Dusk</text>
+<rect x='64' y='193' width='312' height='42' rx='9' fill='#ffcc8a'/>
+<text x='213' y='219.1' fill='#1e1d24' font-size='15' font-weight='600' text-anchor='middle'>give riri a cookie on Ko-fi</text>
+<path d='M342 219L352 209' fill='none' stroke='#1e1d24' stroke-width='1.7' stroke-linecap='round'/>
+<path d='M343 209L352 209' fill='none' stroke='#1e1d24' stroke-width='1.7' stroke-linecap='round'/>
+<path d='M352 209L352 218' fill='none' stroke='#1e1d24' stroke-width='1.7' stroke-linecap='round'/>
+<rect x='24' y='276' width='392' height='1' rx='0' fill='#3d4459'/>
+<text x='24' y='310.76' fill='#acb5c9' font-size='14' font-weight='400' text-anchor='start'>Ctrl + Alt + 0    reset dimming</text>
+<rect x='292' y='289' width='124' height='34' rx='9' fill='#282d3c'/>
+<text x='354' y='311.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='middle'>hide to tray</text>
+</svg>

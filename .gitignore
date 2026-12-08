@@ -1,0 +1,15 @@
+/out/
+/Dusk.exe
+/preview
+/preview.exe
+*.ini
+*.obj
+*.o
+*.pdb
+*.zip
+__pycache__/
+*.pyc
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db

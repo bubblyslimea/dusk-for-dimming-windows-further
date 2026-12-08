@@ -1,0 +1,44 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='440' height='410' viewBox='0 0 440 410' font-family='Segoe UI, Open Sans, sans-serif' xml:space='preserve'>
+<title>Dusk monitor controls preview</title>
+<rect x='0' y='0' width='440' height='410' rx='16' fill='#161923'/>
+<rect x='24' y='19' width='92' height='38' rx='9' fill='#282d3c'/>
+<text x='70' y='43.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='middle'>Desktop</text>
+<rect x='124' y='19' width='92' height='38' rx='9' fill='#ffcc8a'/>
+<text x='170' y='43.1' fill='#1e1d24' font-size='15' font-weight='600' text-anchor='middle'>Monitors</text>
+<rect x='224' y='19' width='92' height='38' rx='9' fill='#282d3c'/>
+<text x='270' y='43.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='middle'>Cookie</text>
+<rect x='324' y='19' width='92' height='38' rx='9' fill='#282d3c'/>
+<text x='370' y='43.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='middle'>Settings</text>
+<text x='24' y='90.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='start'>display 1</text>
+<text x='122' y='89.76' fill='#acb5c9' font-size='14' font-weight='400' text-anchor='start'>main  &#183;  2560 &#215; 1440</text>
+<text x='416' y='92.48' fill='#ffcc8a' font-size='22' font-weight='600' text-anchor='end'>20%</text>
+<rect x='36' y='110' width='368' height='6' rx='3' fill='#3d4459'/>
+<rect x='36' y='110' width='82' height='6' rx='3' fill='#ffcc8a'/>
+<rect x='108' y='103' width='20' height='20' rx='10' fill='#ffcc8a'/>
+<rect x='113' y='108' width='10' height='10' rx='5' fill='#161923'/>
+<text x='24' y='160.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='start'>display 2</text>
+<text x='122' y='159.76' fill='#acb5c9' font-size='14' font-weight='400' text-anchor='start'>1920 &#215; 1080</text>
+<text x='416' y='162.48' fill='#ffcc8a' font-size='22' font-weight='600' text-anchor='end'>35%</text>
+<rect x='36' y='180' width='368' height='6' rx='3' fill='#3d4459'/>
+<rect x='36' y='180' width='143' height='6' rx='3' fill='#ffcc8a'/>
+<rect x='169' y='173' width='20' height='20' rx='10' fill='#ffcc8a'/>
+<rect x='174' y='178' width='10' height='10' rx='5' fill='#161923'/>
+<text x='24' y='230.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='start'>display 3</text>
+<text x='122' y='229.76' fill='#acb5c9' font-size='14' font-weight='400' text-anchor='start'>1920 &#215; 1080</text>
+<text x='416' y='232.48' fill='#ffcc8a' font-size='22' font-weight='600' text-anchor='end'>50%</text>
+<rect x='36' y='250' width='368' height='6' rx='3' fill='#3d4459'/>
+<rect x='36' y='250' width='204' height='6' rx='3' fill='#ffcc8a'/>
+<rect x='230' y='243' width='20' height='20' rx='10' fill='#ffcc8a'/>
+<rect x='235' y='248' width='10' height='10' rx='5' fill='#161923'/>
+<text x='24' y='290.26' fill='#acb5c9' font-size='14' font-weight='400' text-anchor='start'>slide right to dim just that screen</text>
+<rect x='24' y='305' width='110' height='32' rx='9' fill='#282d3c'/>
+<text x='79' y='326.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='middle'>identify</text>
+<rect x='142' y='305' width='106' height='32' rx='9' fill='#282d3c'/>
+<text x='195' y='326.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='middle'>reset all</text>
+<rect x='306' y='305' width='110' height='32' rx='9' fill='#282d3c'/>
+<text x='361' y='326.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='middle'>refresh</text>
+<rect x='24' y='346' width='392' height='1' rx='0' fill='#3d4459'/>
+<text x='24' y='380.76' fill='#acb5c9' font-size='14' font-weight='400' text-anchor='start'>Ctrl + Alt + 0    reset dimming</text>
+<rect x='292' y='359' width='124' height='34' rx='9' fill='#282d3c'/>
+<text x='354' y='381.1' fill='#f4f5fa' font-size='15' font-weight='600' text-anchor='middle'>hide to tray</text>
+</svg>

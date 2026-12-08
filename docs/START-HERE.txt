@@ -1,0 +1,53 @@
+Dusk 1.4.0  ·  Riri Fujiwara
+Windows 10 (1607 or later) and Windows 11  ·  x64
+
+hi, here's how to get your screens where you like them
+
+1. quit any other copy of Dusk or Dimmer from the tray
+2. extract everything to a folder you can write to and open Dusk.exe
+3. open Monitors and click identify to see which screen is which
+
+already using Dusk? replace Dusk.exe in the same folder and keep Dusk.ini
+
+a different level for each screen
+
+slide right to dim just that screen, or use Desktop to match them all
+if two displays share a slider, check that Windows is set to Extend
+
+Dusk dims the picture and leaves the monitor's own brightness alone
+if you changed that setting in an older version, check your monitor's menu
+
+if Alt+Tab looks brighter, check Monitors for the extra shading message
+matching all the levels under Desktop can help
+if colors look off, right-click the moon and uncheck use temporary SDR color curves
+
+where did Dusk go?
+
+click the moon in the tray to bring the window back
+Esc hides it again, and quitting clears the software adjustments Dusk still owns
+
+both switches in Settings start off
+Start with Windows opens Dusk at sign-in for your account
+Start minimized to tray keeps the controls tucked away when you open Dusk
+
+to remove Dusk, turn off Start with Windows, quit and delete the folder
+
+too dark?
+
+Ctrl + Alt + 0 on the number row clears the software dimming
+you can also right-click the moon and choose reset all
+hold Shift while opening a closed copy of Dusk to skip saved levels once
+
+credits
+
+thank you to Nelson Pires for Dimmer, it inspired this little app
+i made Dusk with help from ChatGPT on the code and tests
+
+Settings has my GitHub, my Discord name and the Dusk repo
+if you want to give me a cookie, the button in Cookie opens https://ko-fi.com/ririfuji
+Dusk is free either way
+the links open in your browser when you click them
+Dusk has no telemetry and works offline
+
+Riri Fujiwara
+https://github.com/bubblyslimea
